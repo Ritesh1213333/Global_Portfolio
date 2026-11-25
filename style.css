@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+    /* background-color: brown; */
+}
+
+#main{
+    width: 100%;
+    height: 100%;
+    /* background-color: aqua; */
+}
+
+#main #section1{
+    width: 100%;
+    height: 100%;
+    /* background-color: rgb(26, 151, 155); */
+}
+
+#section1 #navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0px 100px;
+    width: 100%;
+    height: 10%;
+    background-color: rgb(200, 141, 255);
+}
+
+#navbar #logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* width: 200px; */
+    height: 100%;
+    background-color: rgb(255, 210, 210);
+}
+
+#navbar #menu_btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    width: 150px;
+    height: 70%;
+    gap: 5px;
+    background-color: rgb(192, 192, 255);
+}
+
+#menu_btn a{
+    text-transform: uppercase;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+#section1 #main_content{
+    width: 100%;
+    height: 100%;
+    /* background-color: burlywood; */
+}
+
+#main_content #top_cont{
+    padding: 0px 100px;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 70%;
+    /* background-color: yellow; */
+}
+
+#top_cont #left{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    width: 30%;
+    height: 100%;
+    /* background-color: blueviolet; */
+}
+
+#contact_btn  #circle{
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    width: 40px;
+    height: 40px;
+    background-color: rgb(242, 242, 242);
+
+}
+
+#left #hey_txt{
+    font-size: 40px;
+}
+
+#left #title{
+    font-size: 70px;
+}
+
+#left #decription{
+    font-size: 22px;
+}
+
+#left #contact_btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px 10px 10px 20px;
+    border-radius: 40px;
+    width: fit-content;
+    background-color: rgb(26, 26, 26);
+}
+
+#contact_btn a{
+    color: aliceblue;
+    text-decoration: none;
+}
+#top_cont #middle{
+    width: 30%;
+    height: 100%;
+    background-color: rgb(46, 226, 43);
+}
+#top_cont #right{
+    width: 30%;
+    height: 100%;
+    background-color: rgb(22, 216, 168);
+}
+
+#main_content #bottom_cont{
+    display: flex;
+    align-items: center;
+    padding: 0px 100px;
+    gap: 30px;
+    width: 100%;
+    height: 30%;
+    background-color: rgb(255, 142, 76);
+
+}
+
+#bottom_cont .cards{
+    width: 27%;
+    height: 70%;
+    background-color: greenyellow;
+}
