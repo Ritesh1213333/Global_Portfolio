@@ -26,11 +26,12 @@ html,body{
     display: flex;
     justify-content: space-between;
     align-items: center;
-
+    backdrop-filter: blur(5px);
     padding: 0px 100px;
     width: 100%;
     height: 10%;
-    background-color: rgb(200, 141, 255);
+    background-color: rgba(18, 18, 18, 0.218);
+    position: fixed;
 }
 
 #navbar #logo{
@@ -39,7 +40,7 @@ html,body{
     justify-content: center;
     /* width: 200px; */
     height: 100%;
-    background-color: rgb(255, 210, 210);
+    /* background-color: rgb(255, 210, 210); */
 }
 
 #navbar #menu_btn{
@@ -50,13 +51,18 @@ html,body{
     width: 150px;
     height: 70%;
     gap: 5px;
-    background-color: rgb(192, 192, 255);
+    background-color: rgb(35, 35, 35);
 }
 
 #menu_btn a{
+    color: aliceblue;
     text-transform: uppercase;
     font-size: 20px;
     text-decoration: none;
+}
+
+#menu_btn i{
+    color: white;
 }
 
 #section1 #main_content{
@@ -70,18 +76,19 @@ html,body{
     display: flex;
     justify-content: space-between;
     width: 100%;
-    height: 70%;
+    height: 80%;
     /* background-color: yellow; */
 }
 
 #top_cont #left{
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: end;
     gap: 10px;
     width: 30%;
     height: 100%;
     /* background-color: blueviolet; */
+    padding-bottom: 30px;
 }
 
 #contact_btn  #circle{
@@ -97,15 +104,15 @@ html,body{
 }
 
 #left #hey_txt{
-    font-size: 40px;
+    font-size: 30px;
 }
 
 #left #title{
-    font-size: 70px;
+    font-size: 50px;
 }
 
 #left #decription{
-    font-size: 22px;
+    font-size: 16px;
 }
 
 #left #contact_btn{
@@ -126,27 +133,144 @@ html,body{
 #top_cont #middle{
     width: 30%;
     height: 100%;
-    background-color: rgb(46, 226, 43);
+    background-image: url("https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+    background-size: cover;
+    border-bottom-left-radius: 200px;
+    border-bottom-right-radius: 200px;
 }
 #top_cont #right{
+    display: flex;
+    justify-content: right;
+    align-items: end;
     width: 30%;
     height: 100%;
-    background-color: rgb(22, 216, 168);
+    padding-bottom: 50px;
+    /* background-color: rgb(22, 216, 168); */
+}
+
+#top_cont #right #about{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 200px;
+    height: 320px;
+    /* background-color: rgb(190, 253, 255); */
+}
+
+#about .details{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-align: right;
+    /* width: 80%; */
+    /* height: 83px; */
+    /* background-color: blueviolet; */
+}
+
+#about .details h1{
+    font-size: 28px;
+}
+
+#about .details p{
+    font-size: 16px;
 }
 
 #main_content #bottom_cont{
     display: flex;
     align-items: center;
     padding: 0px 100px;
-    gap: 30px;
+    justify-content: space-between;
     width: 100%;
-    height: 30%;
-    background-color: rgb(255, 142, 76);
+    height: 20%;
+    /* background-color: rgb(255, 142, 76); */
 
 }
 
 #bottom_cont .cards{
-    width: 27%;
-    height: 70%;
-    background-color: greenyellow;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 17%;
+    /* height: 70%; */
+    /* background-color: greenyellow; */
+}
+
+#bottom_cont .cards h1{
+    font-size: 28px;
+}
+
+#bottom_cont .cards p{
+    font-size: 20px;
+}
+
+
+
+/* section2 */
+
+#main #section2{
+    padding: 0px 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+    height: 80%;
+    /* background-color: black; */
+}
+
+#section2 #trust{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    /* height: 20%; */
+    /* background-color: red; */
+}
+
+#section2 #brands{
+    display: flex;
+    flex-direction: column;
+    /* gap: 5px; */
+    width: 100%;
+    height: 30%;
+    /* background-color: greenyellow; */
+    border: 1px solid #d8d8d8;
+}
+
+#brands #top{
+    display: flex;
+    /* gap: 5px; */
+    width: 100%;
+    height: 50%;
+    border-bottom: 1px solid rgb(198, 198, 198) ;
+    /* background-color: yellow; */
+}
+
+#brands #bottom{
+     display: flex;
+    /* gap: 5px; */
+    width: 100%;
+    height: 50%;
+    /* background-color: rgb(13, 255, 0); */
+}
+
+#brands .companies{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: calc(100%/4);
+    height: 100%;
+    /* background-color: rgb(169, 248, 169); */
+    color: grey;
+    border-right: 1px solid rgb(198, 198, 198);
+
+}
+
+.companies i{
+    font-size: 30px;
+}
+
+.companies h1{
+    font-size: 20px;
 }
